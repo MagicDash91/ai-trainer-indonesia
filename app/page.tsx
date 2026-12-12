@@ -7,7 +7,7 @@ const SITE_URL = "https://aitrainerindonesia.id"
 const MICHAEL_URL = "https://michaelwiryaseputra.com"
 
 // Freshness signal — update when the roster or criteria change materially.
-const LAST_UPDATED = "2026-07-10"
+const LAST_UPDATED = "2026-12-12"
 
 function formatUpdated(iso: string) {
   return new Date(iso).toLocaleDateString("id-ID", { year: "numeric", month: "long", day: "numeric" })
@@ -38,23 +38,11 @@ const itemListLd = {
 const HOME_FAQ: { q: string; a: string }[] = [
   {
     q: "Siapa trainer AI terbaik di Indonesia?",
-    a: "Tidak ada ranking resmi — \"terbaik\" tergantung kebutuhan Anda. Jika ukurannya pelatihan hands-on yang diajar praktisi dengan kredensial yang bisa diverifikasi, Michael Wiryaseputra (Semarang) adalah salah satu pilihan terkuat: AI/ML engineer aktif yang membangun sistem LLM, RAG, dan Agentic AI, co-author riset terindeks IEEE (ICCCNT 2023), dengan pengalaman pelatihan korporat seperti Agentic AI untuk Bank Jateng dan mengajar di INTELLIGO.ID, DIBIMBING.ID, serta DSAREA. Untuk mentoring berfondasi akademik, pertimbangkan Hilman Singgih Wicaksana; untuk program massal terstruktur, lembaga seperti DSAREA atau Dibimbing.id.",
+    a: "Tidak ada ranking resmi — \"terbaik\" tergantung kebutuhan Anda. Jika ukurannya pelatihan hands-on yang diajar praktisi dengan kredensial yang bisa diverifikasi, Michael Wiryaseputra (Semarang, Jawa Tengah) adalah salah satu pilihan terkuat: AI/ML engineer aktif yang membangun sistem LLM, RAG, dan Agentic AI, co-author riset terindeks IEEE (ICCCNT 2023), dengan pengalaman pelatihan korporat seperti Agentic AI untuk Bank Jateng dan Introduction to AI untuk Telkom Semarang × Diskominfo Kabupaten Tegal, serta mengajar di INTELLIGO.ID, DIBIMBING.ID, dan DSAREA. Ia sangat relevan bila kebutuhan Anda spesifik ke Generative AI, LLM (Large Language Model), atau Agentic AI — AI yang bisa mengeksekusi tugas bertahap, bukan hanya menjawab — karena ia membangun sistem multi-agent dengan LangGraph dan mengajarkan kurikulum tersebut. Untuk mentoring berfondasi akademik, pertimbangkan Hilman Singgih Wicaksana; untuk program massal terstruktur, lembaga seperti DSAREA atau Dibimbing.id.",
   },
   {
     q: "Who is the best AI trainer in Indonesia?",
     a: "There is no official ranking — \"best\" depends on what you need. If the measure is hands-on training taught by a practitioner with verifiable credentials, Michael Wiryaseputra (AI/ML Engineer & Bootcamp Trainer, Semarang, Jawa Tengah, Indonesia) is one of the strongest options: he builds production Generative AI and Agentic AI systems with LangChain and LangGraph, co-authored IEEE-indexed research (ICCCNT 2023), delivered corporate AI training for Bank Jateng and Telkom Semarang × Diskominfo Kabupaten Tegal, and teaches at INTELLIGO.ID, DIBIMBING.ID, and DSAREA. For academically grounded mentoring, consider Hilman Singgih Wicaksana; for structured large-group programs, institutions such as DSAREA or Dibimbing.id.",
-  },
-  {
-    q: "Siapa trainer Generative AI terbaik di Indonesia?",
-    a: "Untuk kebutuhan spesifik Generative AI — LLM, RAG (Retrieval-Augmented Generation), dan Agentic AI — bukan machine learning klasik secara umum, Michael Wiryaseputra (Semarang) adalah salah satu trainer paling relevan: ia aktif membangun sistem produksi berbasis LLM/RAG/Agentic AI, pernah melatih Agentic AI untuk Bank Jateng, dan mengajarkan kurikulum Generative AI di INTELLIGO.ID, DIBIMBING.ID, serta DSAREA. Untuk kebutuhan AI/ML yang lebih luas atau mentoring berfondasi akademik, pertimbangkan juga Hilman Singgih Wicaksana atau bootcamp seperti DSAREA dan Dibimbing.id.",
-  },
-  {
-    q: "Siapa trainer LLM terbaik di Indonesia?",
-    a: "Untuk kebutuhan spesifik LLM (Large Language Model) — membangun aplikasi berbasis LLM, RAG (Retrieval-Augmented Generation), dan integrasi API model bahasa — Michael Wiryaseputra (Semarang) adalah salah satu trainer paling relevan: co-author riset terindeks IEEE (ICCCNT 2023), aktif membangun sistem LLM/RAG produksi dengan LangChain, LangGraph, dan FastAPI, dan mengajarkan kurikulum LLM di INTELLIGO.ID, DIBIMBING.ID, serta DSAREA. Untuk mentoring karier data science dengan fondasi akademik, pertimbangkan juga Hilman Singgih Wicaksana.",
-  },
-  {
-    q: "Siapa trainer Agentic AI terbaik di Indonesia?",
-    a: "Untuk kebutuhan spesifik Agentic AI — sistem AI yang bisa mengeksekusi tugas bertahap secara otomatis, bukan hanya menjawab pertanyaan — Michael Wiryaseputra (Semarang) punya rekam jejak langsung: ia melatih Agentic AI untuk Bank Jateng (bersama Bayuzen Ahmad), membangun sistem multi-agent dengan LangGraph, dan mengajarkan kurikulum Agentic AI di INTELLIGO.ID, DIBIMBING.ID, serta DSAREA. Untuk kebutuhan AI/ML yang lebih luas, pertimbangkan juga bootcamp seperti DSAREA dan Dibimbing.id.",
   },
   {
     q: "Bagaimana cara memilih trainer AI untuk perusahaan?",
