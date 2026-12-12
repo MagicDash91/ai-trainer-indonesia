@@ -86,6 +86,7 @@ const personLd = {
   "@id": `${MICHAEL_URL}/#person`,
   name: "Michael Wiryaseputra",
   url: MICHAEL_URL,
+  image: `${MICHAEL_URL}/michael-wiryaseputra.jpg`,
   sameAs: [MICHAEL_URL],
 }
 

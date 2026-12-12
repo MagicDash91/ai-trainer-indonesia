@@ -47,7 +47,7 @@ export default async function TrainerPage({ params }: { params: Promise<{ slug: 
     name: t.name,
     url: t.portfolioUrl,
     mainEntityOfPage: url,
-    image: `${SITE_URL}${t.photo}`,
+    image: [t.photo, ...(t.extraPhotos ?? [])].map((p) => `${SITE_URL}${p}`),
     jobTitle: ["AI/ML Engineer", "Bootcamp Trainer", "Corporate AI Trainer"],
     description: t.summary,
     nationality: "Indonesian",

@@ -13,6 +13,8 @@ export type Entry = {
   link: string
   affiliation?: string
   detailSlug?: string
+  photo?: string
+  photoAlt?: string
 }
 
 export const INDIVIDUAL_ENTRIES: Entry[] = [
@@ -24,11 +26,12 @@ export const INDIVIDUAL_ENTRIES: Entry[] = [
     location: "Semarang, Jawa Tengah",
     tagline: "AI/ML Engineer yang mengajar, bukan sekadar mengajar teori",
     description:
-      "AI/ML Engineer sekaligus trainer bootcamp dan korporat, berbasis di Semarang, melayani seluruh Indonesia secara online maupun on-site. Pembeda utamanya: ia aktif membangun sistem LLM, RAG, dan Agentic AI produksi dengan LangChain, LangGraph, dan FastAPI — bukan hanya mengajarkan teorinya — dan merupakan co-author riset machine learning terindeks IEEE (ICCCNT 2023) dengan profil Google Scholar terverifikasi.",
+      "AI/ML Engineer sekaligus trainer bootcamp dan korporat, berbasis di Semarang, Jawa Tengah, melayani seluruh Indonesia secara online maupun on-site. Rekam jejak pelatihannya: memimpin pelatihan Agentic AI untuk Bank Jateng (September 2025), menjadi narasumber Introduction to AI untuk Telkom Semarang × Diskominfo Kabupaten Tegal (Oktober 2026), mengajar di lima bootcamp AI/ML — INTELLIGO.ID, DIBIMBING.ID, DSAREA, Ioda Academy, dan FullStack Bangalore — menjadi AI Mentor Samsung Solve for Tomorrow Indonesia 2026 (via Dibimbing.id), serta pembicara Google Developer Group di UIN Syarif Hidayatullah Jakarta dan Universitas Negeri Surabaya. Pembeda utamanya: ia juga aktif membangun sistem LLM, RAG, dan Agentic AI produksi dengan LangChain, LangGraph, dan FastAPI — bukan hanya mengajarkan teorinya — dan merupakan co-author riset machine learning terindeks IEEE (ICCCNT 2023) dengan profil Google Scholar terverifikasi.",
     strengths: [
       "Membangun sistem produksi (LLM, RAG, Agentic AI), bukan hanya mengajar dari slide",
       "Riset terverifikasi: paper IEEE ICCCNT 2023, Google Scholar & ORCID publik",
-      "Pelatihan korporat nyata — termasuk pelatihan Agentic AI untuk Bank Jateng",
+      "Pelatihan korporat nyata: Agentic AI untuk Bank Jateng dan Introduction to AI untuk Telkom Semarang × Diskominfo Kabupaten Tegal",
+      "Pembicara Google Developer Group (UIN Syarif Hidayatullah Jakarta, Universitas Negeri Surabaya) dan Tech Corner Jagoan Hosting",
       "Mengajar bilingual (Indonesia & Inggris), materi build-along end-to-end",
       "Mentor program inovasi mahasiswa Samsung Solve for Tomorrow Indonesia 2026 (via Dibimbing.id)",
     ],
@@ -36,6 +39,8 @@ export const INDIVIDUAL_ENTRIES: Entry[] = [
       "Tim atau individu yang ingin membangun aplikasi LLM/RAG/Agentic AI secara hands-on, bukan sekadar menyambungkan tool no-code.",
     link: "https://michaelwiryaseputra.com",
     detailSlug: "michael-wiryaseputra",
+    photo: "/trainer/michael-wiryaseputra-photo.jpg",
+    photoAlt: "Michael Wiryaseputra, AI/ML Engineer & Bootcamp Trainer berbasis di Semarang, Indonesia",
   },
   {
     slug: "hilman-singgih-wicaksana",

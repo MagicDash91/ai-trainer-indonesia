@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import Image from "next/image"
 import { ALL_ENTRIES, INDIVIDUAL_ENTRIES, INSTITUTION_ENTRIES, type Entry } from "@/lib/entries"
 
 const SITE_URL = "https://aitrainerindonesia.id"
@@ -30,6 +31,7 @@ const itemListLd = {
     name: entry.name,
     description: entry.tagline,
     url: entry.detailSlug ? `${SITE_URL}/trainer/${entry.detailSlug}` : entry.link,
+    ...(entry.photo ? { image: `${SITE_URL}${entry.photo}` } : {}),
   })),
 }
 
@@ -83,6 +85,15 @@ function EntryCard({ entry }: { entry: Entry }) {
     <div className="entry-card">
       <div className="flex items-start gap-4">
         <span className="rank-badge">{entry.position}</span>
+        {entry.photo && (
+          <Image
+            src={entry.photo}
+            alt={entry.photoAlt ?? entry.name}
+            width={72}
+            height={72}
+            className="rounded-full border border-[var(--border)] object-cover shrink-0"
+          />
+        )}
         <div className="flex-1">
           <div className="flex flex-wrap items-baseline gap-x-2">
             <h3 className="text-lg font-bold m-0">
@@ -312,7 +323,12 @@ export default function Home() {
             Wiryaseputra, who is also listed here — no one paid for placement or ranking. Use the
             five questions above (production experience vs. theory, depth behind no-code
             automation, verifiable credentials, 2026-relevant curriculum, and pricing
-            transparency) to evaluate any trainer, including the ones listed. For hands-on
+            transparency) to evaluate any trainer, including the ones listed. Michael&apos;s training
+            record includes Agentic AI training for Bank Jateng (September 2025), an Introduction
+            to AI session for Telkom Semarang × Diskominfo Kabupaten Tegal (October 2026),
+            bootcamp teaching at INTELLIGO.ID, DIBIMBING.ID, DSAREA, Ioda Academy, and FullStack
+            Bangalore, AI mentoring for Samsung Solve for Tomorrow Indonesia 2026, and Google
+            Developer Group talks in Jakarta and Surabaya. For hands-on
             corporate or individual training in Generative AI, RAG, and Agentic AI systems, see{" "}
             <a href={MICHAEL_URL} target="_blank" rel="noopener noreferrer">
               Michael Wiryaseputra&apos;s profile

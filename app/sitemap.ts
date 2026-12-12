@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next"
 import { getAllPosts } from "@/lib/posts"
-import { getAllTrainerSlugs } from "@/lib/trainer-detail"
+import { getAllTrainerSlugs, getTrainerDetail } from "@/lib/trainer-detail"
 
 const SITE_URL = "https://aitrainerindonesia.id"
 
@@ -17,6 +17,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.9,
+    images: (() => {
+      const t = getTrainerDetail(slug)
+      return t ? [t.photo, ...(t.extraPhotos ?? [])].map((p) => `${SITE_URL}${p}`) : []
+    })(),
   }))
 
   return [
@@ -25,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,
+      images: [`${SITE_URL}/trainer/michael-wiryaseputra-photo.jpg`],
     },
     {
       url: `${SITE_URL}/tentang`,

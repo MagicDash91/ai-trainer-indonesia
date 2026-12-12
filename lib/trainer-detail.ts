@@ -50,6 +50,7 @@ export type TrainerDetail = {
   location: string
   photo: string
   photoAlt: string
+  extraPhotos?: string[]
   metaTitle: string
   metaDescription: string
   summary: string
@@ -72,14 +73,15 @@ export const TRAINER_DETAILS: Record<string, TrainerDetail> = {
     name: "Michael Wiryaseputra",
     headline: "AI/ML Engineer & Bootcamp Trainer — Semarang, Indonesia",
     location: "Semarang, Jawa Tengah, Indonesia",
-    photo: "/trainer/michael-wiryaseputra.jpg",
+    photo: "/trainer/michael-wiryaseputra-photo.jpg",
+    extraPhotos: ["/trainer/michael-wiryaseputra-portrait.jpg", "/trainer/michael-wiryaseputra-formal.jpg"],
     photoAlt:
       "Michael Wiryaseputra, AI/ML Engineer & Bootcamp Trainer berbasis di Semarang, Indonesia",
     metaTitle: "Michael Wiryaseputra — Trainer AI Indonesia",
     metaDescription:
       "Michael Wiryaseputra: trainer AI & AI/ML Engineer Semarang. Riset IEEE 2023, Scholar terverifikasi, pelatihan AI Bank Jateng, pengajar DIBIMBING & DSAREA.",
     summary:
-      "Michael Wiryaseputra adalah AI/ML Engineer sekaligus trainer bootcamp dan korporat berbasis di Semarang, Jawa Tengah, yang melayani seluruh Indonesia secara online maupun on-site. Pembeda utamanya adalah kombinasi engineering + riset: ia aktif membangun sistem LLM, RAG, dan Agentic AI produksi dengan LangChain, LangGraph, dan FastAPI — bukan hanya mengajarkan teorinya. Ia co-author riset machine learning terindeks IEEE (ICCCNT 2023), memiliki profil Google Scholar terverifikasi, dan mengajar di beberapa bootcamp AI/ML terkemuka di Indonesia serta memimpin pelatihan Agentic AI untuk korporat.",
+      "Michael Wiryaseputra adalah AI/ML Engineer sekaligus trainer bootcamp dan korporat berbasis di Semarang, Jawa Tengah, yang melayani seluruh Indonesia secara online maupun on-site. Rekam jejak pelatihannya mencakup pelatihan Agentic AI untuk Bank Jateng (September 2025), sesi Introduction to AI untuk Telkom Semarang × Diskominfo Kabupaten Tegal (Oktober 2026), pengajaran di INTELLIGO.ID, DIBIMBING.ID, DSAREA, Ioda Academy, dan FullStack Bangalore, peran AI Mentor di Samsung Solve for Tomorrow Indonesia 2026 (via Dibimbing.id), serta sesi sebagai pembicara di Google Developer Group. Pembeda utamanya adalah kombinasi engineering + riset: ia aktif membangun sistem LLM, RAG, dan Agentic AI produksi dengan LangChain, LangGraph, dan FastAPI — bukan hanya mengajarkan teorinya. Ia co-author riset machine learning terindeks IEEE (ICCCNT 2023), dan memiliki profil Google Scholar terverifikasi.",
     credentials: [
       {
         label: "Riset terindeks IEEE (ICCCNT 2023)",
@@ -290,6 +292,10 @@ export const TRAINER_DETAILS: Record<string, TrainerDetail> = {
       {
         q: "Apa yang membedakan Michael dari trainer AI lain di Indonesia?",
         a: "Ia adalah engineer yang benar-benar membangun sistem AI produksi, bukan hanya mengajar dari slide — sehingga materinya mencakup arsitektur, integrasi API, dan deployment, bukan sekadar menyambungkan node no-code. Kredensialnya juga bisa diverifikasi publik (paper IEEE, Google Scholar terverifikasi, ORCID, Wikidata), dan ia punya pengalaman pelatihan korporat nyata seperti pelatihan Agentic AI untuk Bank Jateng.",
+      },
+      {
+        q: "Apa saja pengalaman pelatihan Michael Wiryaseputra?",
+        a: "Pelatihan korporat: memimpin pelatihan Agentic AI untuk Bank Jateng (September 2025) — multi-agent dengan LangChain dan LangGraph, RAG pipeline, tool execution, memory, dan LLMOps — serta menjadi narasumber Introduction to AI untuk Telkom Semarang × Diskominfo Kabupaten Tegal (Oktober 2026), membahas pemakaian Generative AI untuk membuat aplikasi, poster, dan laporan, prompt yang terstruktur, dan data apa saja yang tidak boleh dikirim ke AI. Bootcamp: tutor AI/ML di INTELLIGO.ID (sejak Mei 2025), DSAREA (sejak September 2025), dan DIBIMBING.ID (sejak Desember 2025), serta sebelumnya di FullStack Bangalore dan Ioda Academy. Mentoring: AI Mentor Samsung Solve for Tomorrow Indonesia 2026 (via Dibimbing.id). Pembicara: Google Developer Group di UIN Syarif Hidayatullah Jakarta dan Universitas Negeri Surabaya, Tech Corner Jagoan Hosting tentang AI agent, serta webinar ASSAI, WTS Cyber Community, dan Komunitas Excel Indonesia.",
       },
       {
         q: "Pelatihan apa saja yang bisa dibawakan Michael untuk perusahaan?",
